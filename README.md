@@ -4,7 +4,7 @@
 
 **Real-time gesture-controlled virtual drawing application built with React, MediaPipe Hands.**
 
-[🌐 Live Demo](https://gesture-canvas-nine.vercel.app) • [🐛 Report Bug](../../issues) • [✨ Request Feature](../../issues)
+[🌐 Live Demo](https://gesture-canvas-nine.vercel.app) 
 
 </div>
 
