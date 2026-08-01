@@ -61,7 +61,7 @@ src
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Clone the Repo
 
 ```bash
 # Clone the repository
@@ -80,6 +80,4 @@ npm run dev
 ---
 
 Made with ❤️ by **Mishthi Chaurasia**
-## 📜 License
 
-This project is licensed under the MIT License.
