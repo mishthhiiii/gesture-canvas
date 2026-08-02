@@ -98,7 +98,7 @@ npm run dev
 <div align="center">
 
 
-**Designed & Developed by Mishthi Chaurasia 💙**
+**Made with ❤️ by Mishthi Chaurasia**
 
 
 
